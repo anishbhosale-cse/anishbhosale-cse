@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Anish Bhosale 👋
 
-<!--
-**anishbhosale-cse/anishbhosale-cse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Pursuing B.E. in Computer Science and Engineering
 
-Here are some ideas to get you started:
+💻 Skills
+- Java
+- Python
+- Data Structures & Algorithms
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning
+- DSA
+- Web Development
+- Git & GitHub
+
+🎯 Goal
+Software Development Internship and Placement Opportunities
